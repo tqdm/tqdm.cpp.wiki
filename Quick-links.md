@@ -1,5 +1,3 @@
-# Quick links
-
 *A navigation menu for the tqdm.cpp project.*
 
  - Ad-hoc [chat room](http://chat.stackexchange.com/rooms/43704/tqdm-cpp)
